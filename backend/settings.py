@@ -249,4 +249,4 @@ FIREBASE_CLIENT_ID = os.environ.get('FIREBASE_CLIENT_ID')
 FIREBASE_CLIENT_CERT_URL = os.environ.get('FIREBASE_CLIENT_CERT_URL')
 # Frontend URL — used in password reset emails
 FRONTEND_URL = config('FRONTEND_URL', default='https://food-xi-ochre.vercel.app')
-ADMIN_SETUP_KEY = config('ADMIN_SETUP_KEY', default='')
+ADMIN_SETUP_KEY = config('ADMIN_SETUP_KEY', default='PETERPRAISE')
